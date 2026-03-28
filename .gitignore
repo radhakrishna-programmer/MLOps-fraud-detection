@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# Data
+data/
+*.csv
+
+# OS / junk
+.DS_Store
+Thumbs.db
+
+# Installers / binaries
+*.exe
+*.msi
+*.zip
+*.tar
